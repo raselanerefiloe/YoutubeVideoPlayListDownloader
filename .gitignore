@@ -1,0 +1,69 @@
+# Build artifacts
+/build/
+/Release/
+/Debug/
+/x64/
+/*.exe
+/*.dll
+/*.obj
+/*.lib
+/*.pdb
+/CMakeFiles/
+/CMakeCache.txt
+/Testing/
+Makefile
+cmake_install.cmake
+
+# Logs
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.cache
+*.o
+*.out
+
+# Python-related (pyenv + yt-dlp)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+.venv*/
+.pyenv/
+.pyenv-win/
+*.egg-info
+pip-wheel-metadata/
+*.whl
+
+# OS / IDE-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+.vs/
+*.sln.ide
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# Output
+/downloads/
+*.mp4
+*.webm
+*.mkv
+*.mp3
+
+# JSON metadata dumps
+*.json
+
+# Logs
+download_log.txt
